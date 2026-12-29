@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="midnight_navy">#FF14243A</color>
+    <color name="sapphire_blue">#FF2456A6</color>
+    <color name="steel_blue">#FF54718F</color>
+    <color name="silver_blue">#FF8C9BAD</color>
+    <color name="ice_background">#FFEDF1F6</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

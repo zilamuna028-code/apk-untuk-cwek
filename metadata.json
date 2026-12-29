@@ -1,0 +1,6 @@
+{
+  "name": "My Period Diary",
+  "description": "Aplikasi pencatat siklus menstruasi pribadi berdasarkan tanggal, bulan, dan tahun dengan kalender interaktif, riwayat lengkap, analisis siklus, dan ekspor CSV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
